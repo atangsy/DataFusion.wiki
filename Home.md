@@ -1,5 +1,5 @@
 ## 
-实体事件管理系统
+实体事件管理系统  
 path:kjb/entity/show  
 功能：展示当前用户账号下的所有实体和事件
 path:kjb/entity/update  
