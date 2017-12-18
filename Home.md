@@ -1,7 +1,7 @@
 ## 
 实体事件管理系统  
-path:kjb/entity/show  
-功能：展示当前用户账号下的所有实体和事件
+path:kjb/entity/show    
+功能：展示当前用户账号下的所有实体和事件  
 path:kjb/entity/update  
 功能：修改某条实体或者事件的属性  
 path:kjb/entity/delete  
